@@ -1,7 +1,7 @@
-import random
+`import random
 from random import randint
 import re
-class player:  #will be changed just temporary 
+class player:  #will be changed just temporary
     def __init__(self):
         self.name = ""
         self.health = 10
@@ -109,3 +109,4 @@ while(player.health > 0): #input loop always asking for a command when not in ba
     if not commandFound: #if input does not match any of the keys then commandFound is not true so this prints and then loops
       print("{} has a brain fart and does nothing." .format(player.name))
 
+`
